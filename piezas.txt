@@ -1,0 +1,17 @@
+CPU,150
+Sensor,110
+Camara,110
+Oruga,64
+Lidar,14
+GPS,40
+Rueda,48
+Bateria,20
+Helice,20
+Ala,14
+Sonar,16
+Radar,14
+Blindaje,20
+Taladro,12
+Pinza,12
+Brazo,18
+Microfono,24

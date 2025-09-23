@@ -1,0 +1,10 @@
+MiloCrawler,CPU,Oruga,Lidar,Sensor,17
+SkySurveyor,CPU,Ala,Camara,GPS,15
+GripMaster,CPU,Pinza,Brazo,Sensor,10
+DrillRover,CPU,Taladro,Oruga,Sensor,9
+SeaEcho,CPU,Sonar,Helice,Sensor,3
+ShieldScout,CPU,Blindaje,Radar,Camara,19
+MisuRunner,CPU,Oruga,Rueda,GPS,10
+GeoMapper,CPU,Lidar,GPS,Camara,6
+UrbanCourier,CPU,Rueda,Bateria,Camara,9
+MedListen,CPU,Microfono,Sensor,Camara,7
